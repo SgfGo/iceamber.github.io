@@ -110,7 +110,7 @@ a:hover {
   justify-content: flex-end;
 }
 
-.tabs button {
+.tabs .tab-link {
   appearance: none;
   border: 0;
   background: transparent;
@@ -121,38 +121,20 @@ a:hover {
   padding: 0.55rem 0.95rem;
   border-radius: 999px;
   cursor: pointer;
+  text-decoration: none;
   transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
-.tabs button:hover {
+.tabs .tab-link:hover {
   color: var(--ink);
   background: rgba(255, 107, 74, 0.1);
 }
 
-.tabs button[aria-selected="true"] {
+.tabs .tab-link.is-active,
+.tabs .tab-link[aria-current="page"] {
   color: #fff;
   background: linear-gradient(135deg, var(--coral), #ff8f3c);
   box-shadow: 0 6px 16px rgba(255, 107, 74, 0.35);
-}
-
-.panel {
-  display: none;
-  animation: panel-in 0.45s ease both;
-}
-
-.panel.is-active {
-  display: block;
-}
-
-@keyframes panel-in {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
 }
 
 .hero {
@@ -522,7 +504,7 @@ th {
     justify-content: stretch;
   }
 
-  .tabs button {
+  .tabs .tab-link {
     flex: 1;
     text-align: center;
     padding: 0.55rem 0.5rem;
